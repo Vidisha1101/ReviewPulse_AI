@@ -1,0 +1,801 @@
+review_text,rating,product,date,platform,customer_id
+Worst purchase recently. bad customer support keeps happening again and again.,2,LearnMate App,2025-11-08,Website,CUST00001
+The LearnMate App feels premium and the user interface is better than expected.,5,LearnMate App,2026-04-01,Website,CUST00002
+Great value for money. notifications works smoothly after daily use.,5,LearnMate App,2026-01-21,App Store,CUST00003
+The LearnMate App feels premium and the login experience is better than expected.,5,LearnMate App,2026-03-09,Website,CUST00004
+"Product is fine for casual use, although slow performance appears sometimes.",3,ShopEase App,2026-02-06,Website,CUST00005
+The ShopEase App feels premium and the login experience is better than expected.,5,ShopEase App,2025-11-13,App Store,CUST00006
+Excellent reports. I am happy with the FinTrack App and would recommend it.,5,FinTrack App,2025-12-23,App Store,CUST00007
+It works as expected. I have mixed feelings about the notifications.,3,FinTrack App,2026-01-26,Website,CUST00008
+The LearnMate App is okay overall. user interface is decent but not exceptional.,3,LearnMate App,2025-12-20,Google Play,CUST00009
+Loved the notifications. Delivery was quick and setup was simple.,5,LearnMate App,2026-01-25,Google Play,CUST00010
+Excellent user interface. I am happy with the ShopEase App and would recommend it.,4,ShopEase App,2025-10-20,Website,CUST00011
+Excellent notifications. I am happy with the LearnMate App and would recommend it.,5,LearnMate App,2025-11-01,Google Play,CUST00012
+Loved the reports. Delivery was quick and setup was simple.,5,LearnMate App,2026-03-18,App Store,CUST00013
+The ShopEase App has refund delay. Very disappointed after using it for a week.,1,ShopEase App,2026-02-27,Google Play,CUST00014
+Excellent reports. I am happy with the FinTrack App and would recommend it.,5,FinTrack App,2025-10-26,Website,CUST00015
+Not worth the price because of app crash. I may return it.,2,LearnMate App,2025-11-20,Google Play,CUST00016
+The LearnMate App is okay overall. user interface is decent but not exceptional.,3,LearnMate App,2026-03-20,Website,CUST00017
+Very satisfied with FinTrack App. The checkout flow is reliable and consistent.,5,FinTrack App,2026-01-16,App Store,CUST00018
+Great value for money. user interface works smoothly after daily use.,4,FinTrack App,2026-03-02,Website,CUST00019
+Excellent user interface. I am happy with the ShopEase App and would recommend it.,4,ShopEase App,2025-11-12,Google Play,CUST00020
+Very satisfied with FinTrack App. The reports is reliable and consistent.,4,FinTrack App,2026-03-09,Website,CUST00021
+Very satisfied with FinTrack App. The reports is reliable and consistent.,5,FinTrack App,2026-02-15,Website,CUST00022
+Bad experience with FinTrack App. Facing bad customer support and support did not help.,2,FinTrack App,2025-10-18,Website,CUST00023
+Frustrated with LearnMate App. refund delay is a recurring problem.,2,LearnMate App,2025-12-18,App Store,CUST00024
+The ShopEase App is okay overall. reports is decent but not exceptional.,4,ShopEase App,2025-12-13,App Store,CUST00025
+Great value for money. reports works smoothly after daily use.,4,ShopEase App,2026-03-30,App Store,CUST00026
+Excellent user interface. I am happy with the LearnMate App and would recommend it.,5,LearnMate App,2025-11-02,App Store,CUST00027
+Great value for money. user interface works smoothly after daily use.,4,LearnMate App,2025-09-16,Website,CUST00028
+It works as expected. I have mixed feelings about the notifications.,3,ShopEase App,2026-01-02,Google Play,CUST00029
+Loved the checkout flow. Delivery was quick and setup was simple.,5,LearnMate App,2026-02-18,App Store,CUST00030
+Very satisfied with FinTrack App. The checkout flow is reliable and consistent.,5,FinTrack App,2026-01-16,Website,CUST00031
+The ShopEase App has login bug. Very disappointed after using it for a week.,2,ShopEase App,2025-12-12,Website,CUST00032
+The LearnMate App is okay overall. login experience is decent but not exceptional.,3,LearnMate App,2026-04-03,App Store,CUST00033
+The FinTrack App is okay overall. user interface is decent but not exceptional.,4,FinTrack App,2026-04-08,App Store,CUST00034
+Loved the checkout flow. Delivery was quick and setup was simple.,5,FinTrack App,2026-04-13,Google Play,CUST00035
+Loved the login experience. Delivery was quick and setup was simple.,4,FinTrack App,2025-12-18,Google Play,CUST00036
+The ShopEase App has refund delay. Very disappointed after using it for a week.,1,ShopEase App,2026-03-16,App Store,CUST00037
+Worst purchase recently. bad customer support keeps happening again and again.,2,LearnMate App,2025-11-05,Google Play,CUST00038
+"Average experience. Some parts are good, but refund delay needs improvement.",4,FinTrack App,2026-01-25,Website,CUST00039
+Excellent login experience. I am happy with the LearnMate App and would recommend it.,4,LearnMate App,2026-03-01,Google Play,CUST00040
+Very satisfied with ShopEase App. The checkout flow is reliable and consistent.,4,ShopEase App,2025-12-25,Website,CUST00041
+Frustrated with FinTrack App. app crash is a recurring problem.,2,FinTrack App,2025-11-26,Website,CUST00042
+Not worth the price because of login bug. I may return it.,2,ShopEase App,2026-02-17,Google Play,CUST00043
+Excellent login experience. I am happy with the LearnMate App and would recommend it.,5,LearnMate App,2025-12-28,Google Play,CUST00044
+Very satisfied with LearnMate App. The notifications is reliable and consistent.,5,LearnMate App,2026-04-08,Google Play,CUST00045
+Great value for money. notifications works smoothly after daily use.,4,LearnMate App,2026-02-06,App Store,CUST00046
+Loved the checkout flow. Delivery was quick and setup was simple.,4,ShopEase App,2026-01-16,Google Play,CUST00047
+Frustrated with LearnMate App. slow performance is a recurring problem.,2,LearnMate App,2025-12-29,App Store,CUST00048
+Great value for money. notifications works smoothly after daily use.,5,FinTrack App,2025-10-08,App Store,CUST00049
+Great value for money. user interface works smoothly after daily use.,5,FinTrack App,2025-12-04,App Store,CUST00050
+Great value for money. reports works smoothly after daily use.,4,FinTrack App,2025-11-05,Website,CUST00051
+Excellent reports. I am happy with the FinTrack App and would recommend it.,4,FinTrack App,2026-02-20,Google Play,CUST00052
+Not worth the price because of refund delay. I may return it.,1,FinTrack App,2026-03-29,Google Play,CUST00053
+The ShopEase App has login bug. Very disappointed after using it for a week.,2,ShopEase App,2026-02-09,App Store,CUST00054
+"Product is fine for casual use, although bad customer support appears sometimes.",3,LearnMate App,2026-03-26,Google Play,CUST00055
+The ShopEase App feels premium and the user interface is better than expected.,5,ShopEase App,2025-12-12,Website,CUST00056
+"Average experience. Some parts are good, but refund delay needs improvement.",3,ShopEase App,2025-12-04,App Store,CUST00057
+"Average experience. Some parts are good, but app crash needs improvement.",3,ShopEase App,2025-12-16,App Store,CUST00058
+Worst purchase recently. slow performance keeps happening again and again.,2,LearnMate App,2026-01-13,App Store,CUST00059
+It works as expected. I have mixed feelings about the checkout flow.,3,FinTrack App,2025-12-31,Google Play,CUST00060
+The ShopEase App feels premium and the notifications is better than expected.,5,ShopEase App,2026-02-08,Google Play,CUST00061
+The FinTrack App has slow performance. Very disappointed after using it for a week.,1,FinTrack App,2026-01-03,Website,CUST00062
+Very satisfied with LearnMate App. The reports is reliable and consistent.,4,LearnMate App,2025-10-30,Google Play,CUST00063
+The LearnMate App is okay overall. notifications is decent but not exceptional.,4,LearnMate App,2025-11-18,App Store,CUST00064
+Bad experience with ShopEase App. Facing slow performance and support did not help.,2,ShopEase App,2025-11-09,Google Play,CUST00065
+It works as expected. I have mixed feelings about the notifications.,3,ShopEase App,2025-12-16,App Store,CUST00066
+Frustrated with FinTrack App. app crash is a recurring problem.,1,FinTrack App,2026-03-07,App Store,CUST00067
+Loved the user interface. Delivery was quick and setup was simple.,5,LearnMate App,2025-12-14,App Store,CUST00068
+The LearnMate App feels premium and the checkout flow is better than expected.,5,LearnMate App,2026-02-19,App Store,CUST00069
+The FinTrack App is okay overall. notifications is decent but not exceptional.,3,FinTrack App,2026-02-18,Website,CUST00070
+It works as expected. I have mixed feelings about the notifications.,4,FinTrack App,2025-12-05,App Store,CUST00071
+Frustrated with LearnMate App. login bug is a recurring problem.,2,LearnMate App,2026-04-02,App Store,CUST00072
+The LearnMate App has bad customer support. Very disappointed after using it for a week.,1,LearnMate App,2025-11-01,Google Play,CUST00073
+Excellent notifications. I am happy with the LearnMate App and would recommend it.,4,LearnMate App,2025-10-27,Google Play,CUST00074
+Excellent user interface. I am happy with the ShopEase App and would recommend it.,4,ShopEase App,2026-03-31,Google Play,CUST00075
+Worst purchase recently. slow performance keeps happening again and again.,2,ShopEase App,2026-03-01,Google Play,CUST00076
+The FinTrack App feels premium and the reports is better than expected.,5,FinTrack App,2026-02-22,App Store,CUST00077
+Great value for money. login experience works smoothly after daily use.,5,FinTrack App,2026-01-14,App Store,CUST00078
+Loved the checkout flow. Delivery was quick and setup was simple.,5,LearnMate App,2026-01-31,Website,CUST00079
+It works as expected. I have mixed feelings about the user interface.,3,LearnMate App,2026-02-25,Website,CUST00080
+Great value for money. user interface works smoothly after daily use.,5,ShopEase App,2026-01-06,Google Play,CUST00081
+Worst purchase recently. app crash keeps happening again and again.,1,FinTrack App,2026-01-26,Google Play,CUST00082
+Worst purchase recently. refund delay keeps happening again and again.,2,ShopEase App,2026-03-10,Google Play,CUST00083
+Worst purchase recently. login bug keeps happening again and again.,2,FinTrack App,2025-11-13,Website,CUST00084
+Loved the checkout flow. Delivery was quick and setup was simple.,5,FinTrack App,2025-12-25,App Store,CUST00085
+It works as expected. I have mixed feelings about the reports.,4,ShopEase App,2026-01-01,Google Play,CUST00086
+The ShopEase App has login bug. Very disappointed after using it for a week.,1,ShopEase App,2025-11-02,App Store,CUST00087
+Loved the login experience. Delivery was quick and setup was simple.,5,ShopEase App,2026-01-08,Website,CUST00088
+The FinTrack App has app crash. Very disappointed after using it for a week.,1,FinTrack App,2025-09-27,Google Play,CUST00089
+The FinTrack App feels premium and the notifications is better than expected.,4,FinTrack App,2026-03-17,Google Play,CUST00090
+Loved the reports. Delivery was quick and setup was simple.,5,FinTrack App,2025-11-09,App Store,CUST00091
+Bad experience with ShopEase App. Facing app crash and support did not help.,1,ShopEase App,2025-10-05,App Store,CUST00092
+Loved the checkout flow. Delivery was quick and setup was simple.,5,ShopEase App,2026-01-13,Website,CUST00093
+Promo code available whatsapp for free reward,1,FinTrack App,2026-03-31,App Store,CUST00094
+The FinTrack App feels premium and the reports is better than expected.,5,FinTrack App,2026-03-31,Website,CUST00095
+The ShopEase App is okay overall. checkout flow is decent but not exceptional.,3,ShopEase App,2025-10-25,App Store,CUST00096
+The ShopEase App has login bug. Very disappointed after using it for a week.,2,ShopEase App,2025-12-16,Google Play,CUST00097
+Very satisfied with FinTrack App. The reports is reliable and consistent.,5,FinTrack App,2025-09-18,App Store,CUST00098
+"Product is fine for casual use, although slow performance appears sometimes.",4,FinTrack App,2025-09-25,Google Play,CUST00099
+Loved the user interface. Delivery was quick and setup was simple.,4,LearnMate App,2026-03-31,App Store,CUST00100
+The FinTrack App feels premium and the user interface is better than expected.,5,FinTrack App,2025-09-30,Website,CUST00101
+Great value for money. user interface works smoothly after daily use.,5,LearnMate App,2026-01-17,Google Play,CUST00102
+Great value for money. reports works smoothly after daily use.,4,ShopEase App,2025-12-20,Website,CUST00103
+"Average experience. Some parts are good, but bad customer support needs improvement.",3,FinTrack App,2025-11-29,Website,CUST00104
+Frustrated with LearnMate App. refund delay is a recurring problem.,2,LearnMate App,2025-12-06,App Store,CUST00105
+Very satisfied with LearnMate App. The reports is reliable and consistent.,5,LearnMate App,2025-10-24,Website,CUST00106
+Excellent checkout flow. I am happy with the ShopEase App and would recommend it.,4,ShopEase App,2026-01-22,Website,CUST00107
+Frustrated with LearnMate App. refund delay is a recurring problem.,2,LearnMate App,2025-12-06,Google Play,CUST00108
+Frustrated with ShopEase App. refund delay is a recurring problem.,1,ShopEase App,2026-01-20,Website,CUST00109
+Excellent notifications. I am happy with the ShopEase App and would recommend it.,5,ShopEase App,2025-12-06,Website,CUST00110
+Excellent reports. I am happy with the FinTrack App and would recommend it.,4,FinTrack App,2025-11-05,Google Play,CUST00111
+It works as expected. I have mixed feelings about the user interface.,4,FinTrack App,2026-01-18,Website,CUST00112
+Loved the notifications. Delivery was quick and setup was simple.,4,FinTrack App,2026-03-17,Website,CUST00113
+Worst purchase recently. app crash keeps happening again and again.,2,FinTrack App,2026-02-04,App Store,CUST00114
+Great value for money. login experience works smoothly after daily use.,4,LearnMate App,2026-01-28,App Store,CUST00115
+Not worth the price because of refund delay. I may return it.,2,FinTrack App,2025-10-10,Google Play,CUST00116
+"Product is fine for casual use, although refund delay appears sometimes.",3,FinTrack App,2025-11-17,Website,CUST00117
+Loved the login experience. Delivery was quick and setup was simple.,5,LearnMate App,2026-03-06,App Store,CUST00118
+The FinTrack App feels premium and the reports is better than expected.,5,FinTrack App,2025-12-26,Website,CUST00119
+It works as expected. I have mixed feelings about the user interface.,3,LearnMate App,2025-12-04,App Store,CUST00120
+"Product is fine for casual use, although login bug appears sometimes.",3,ShopEase App,2025-11-15,Website,CUST00121
+Bad experience with LearnMate App. Facing login bug and support did not help.,1,LearnMate App,2026-01-07,App Store,CUST00122
+FREE FREE FREE discount code visit http://example.com,5,ShopEase App,2025-10-19,Website,CUST00123
+Worst purchase recently. slow performance keeps happening again and again.,2,ShopEase App,2025-09-20,App Store,CUST00124
+Loved the user interface. Delivery was quick and setup was simple.,4,LearnMate App,2026-02-08,Website,CUST00125
+The ShopEase App has slow performance. Very disappointed after using it for a week.,1,ShopEase App,2025-12-17,App Store,CUST00126
+The ShopEase App is okay overall. notifications is decent but not exceptional.,3,ShopEase App,2025-12-26,Website,CUST00127
+Frustrated with LearnMate App. bad customer support is a recurring problem.,2,LearnMate App,2026-01-17,Google Play,CUST00128
+Bad experience with FinTrack App. Facing login bug and support did not help.,2,FinTrack App,2026-03-21,Google Play,CUST00129
+The FinTrack App has login bug. Very disappointed after using it for a week.,1,FinTrack App,2025-12-30,App Store,CUST00130
+It works as expected. I have mixed feelings about the user interface.,3,LearnMate App,2026-04-02,Website,CUST00131
+The LearnMate App feels premium and the login experience is better than expected.,5,LearnMate App,2026-02-06,Website,CUST00132
+The FinTrack App is okay overall. login experience is decent but not exceptional.,4,FinTrack App,2026-03-26,App Store,CUST00133
+Loved the checkout flow. Delivery was quick and setup was simple.,4,FinTrack App,2025-10-22,App Store,CUST00134
+Loved the login experience. Delivery was quick and setup was simple.,5,LearnMate App,2025-11-21,App Store,CUST00135
+Very satisfied with LearnMate App. The reports is reliable and consistent.,5,LearnMate App,2026-02-05,App Store,CUST00136
+Great value for money. user interface works smoothly after daily use.,4,FinTrack App,2026-01-27,Website,CUST00137
+It works as expected. I have mixed feelings about the notifications.,3,ShopEase App,2025-10-13,Google Play,CUST00138
+"Average experience. Some parts are good, but login bug needs improvement.",3,ShopEase App,2026-02-14,App Store,CUST00139
+The ShopEase App feels premium and the user interface is better than expected.,4,ShopEase App,2025-10-22,Website,CUST00140
+The LearnMate App feels premium and the notifications is better than expected.,4,LearnMate App,2025-10-06,Website,CUST00141
+It works as expected. I have mixed feelings about the reports.,3,LearnMate App,2025-12-11,Google Play,CUST00142
+The ShopEase App has app crash. Very disappointed after using it for a week.,1,ShopEase App,2025-11-07,App Store,CUST00143
+The LearnMate App is okay overall. user interface is decent but not exceptional.,3,LearnMate App,2026-01-16,Website,CUST00144
+The ShopEase App feels premium and the user interface is better than expected.,5,ShopEase App,2025-11-19,Google Play,CUST00145
+The LearnMate App is okay overall. user interface is decent but not exceptional.,3,LearnMate App,2026-01-12,Google Play,CUST00146
+Loved the notifications. Delivery was quick and setup was simple.,5,ShopEase App,2025-09-19,Google Play,CUST00147
+Frustrated with FinTrack App. refund delay is a recurring problem.,2,FinTrack App,2025-10-10,Website,CUST00148
+Bad experience with LearnMate App. Facing slow performance and support did not help.,2,LearnMate App,2026-01-21,Google Play,CUST00149
+The FinTrack App feels premium and the reports is better than expected.,5,FinTrack App,2025-12-09,App Store,CUST00150
+Great value for money. notifications works smoothly after daily use.,5,FinTrack App,2026-02-22,App Store,CUST00151
+The FinTrack App has bad customer support. Very disappointed after using it for a week.,1,FinTrack App,2026-02-04,Google Play,CUST00152
+Very satisfied with ShopEase App. The checkout flow is reliable and consistent.,5,ShopEase App,2026-03-20,Google Play,CUST00153
+Very satisfied with LearnMate App. The reports is reliable and consistent.,5,LearnMate App,2026-02-08,Google Play,CUST00154
+"Average experience. Some parts are good, but refund delay needs improvement.",4,ShopEase App,2025-11-06,Google Play,CUST00155
+Promo code available whatsapp for free reward,1,FinTrack App,2026-01-03,Google Play,CUST00156
+The LearnMate App is okay overall. reports is decent but not exceptional.,4,LearnMate App,2026-02-04,Google Play,CUST00157
+Not worth the price because of slow performance. I may return it.,2,FinTrack App,2025-09-22,Website,CUST00158
+The ShopEase App feels premium and the checkout flow is better than expected.,4,ShopEase App,2026-04-02,Google Play,CUST00159
+"Average experience. Some parts are good, but refund delay needs improvement.",3,FinTrack App,2026-02-17,App Store,CUST00160
+Frustrated with FinTrack App. login bug is a recurring problem.,1,FinTrack App,2026-03-10,Google Play,CUST00161
+The LearnMate App feels premium and the checkout flow is better than expected.,4,LearnMate App,2025-12-23,Google Play,CUST00162
+Not worth the price because of app crash. I may return it.,2,FinTrack App,2026-03-29,App Store,CUST00163
+Frustrated with FinTrack App. slow performance is a recurring problem.,2,FinTrack App,2025-10-30,Google Play,CUST00164
+Very satisfied with ShopEase App. The notifications is reliable and consistent.,4,ShopEase App,2026-01-02,Google Play,CUST00165
+Frustrated with LearnMate App. login bug is a recurring problem.,2,LearnMate App,2026-02-18,App Store,CUST00166
+The LearnMate App feels premium and the user interface is better than expected.,4,LearnMate App,2025-10-12,Website,CUST00167
+The LearnMate App is okay overall. user interface is decent but not exceptional.,4,LearnMate App,2025-09-25,Website,CUST00168
+Not worth the price because of bad customer support. I may return it.,2,FinTrack App,2025-12-01,App Store,CUST00169
+"Product is fine for casual use, although login bug appears sometimes.",3,FinTrack App,2025-09-28,Website,CUST00170
+Very satisfied with LearnMate App. The checkout flow is reliable and consistent.,5,LearnMate App,2026-01-21,Website,CUST00171
+Very satisfied with FinTrack App. The checkout flow is reliable and consistent.,5,FinTrack App,2026-01-08,App Store,CUST00172
+The LearnMate App feels premium and the reports is better than expected.,5,LearnMate App,2025-11-18,Google Play,CUST00173
+Excellent login experience. I am happy with the LearnMate App and would recommend it.,5,LearnMate App,2026-03-14,Google Play,CUST00174
+Excellent checkout flow. I am happy with the LearnMate App and would recommend it.,5,LearnMate App,2025-10-25,Website,CUST00175
+The FinTrack App feels premium and the notifications is better than expected.,4,FinTrack App,2025-10-23,Website,CUST00176
+Worst purchase recently. bad customer support keeps happening again and again.,2,LearnMate App,2025-12-03,App Store,CUST00177
+Excellent reports. I am happy with the LearnMate App and would recommend it.,5,LearnMate App,2025-11-05,Google Play,CUST00178
+The ShopEase App feels premium and the checkout flow is better than expected.,5,ShopEase App,2026-04-09,Website,CUST00179
+Very satisfied with FinTrack App. The user interface is reliable and consistent.,5,FinTrack App,2025-12-28,App Store,CUST00180
+The FinTrack App is okay overall. reports is decent but not exceptional.,3,FinTrack App,2026-02-20,App Store,CUST00181
+Very satisfied with FinTrack App. The reports is reliable and consistent.,4,FinTrack App,2025-12-13,Website,CUST00182
+The LearnMate App feels premium and the notifications is better than expected.,4,LearnMate App,2025-09-27,Google Play,CUST00183
+"Average experience. Some parts are good, but refund delay needs improvement.",4,LearnMate App,2026-03-11,Website,CUST00184
+Worst purchase recently. login bug keeps happening again and again.,2,ShopEase App,2025-10-08,Google Play,CUST00185
+Excellent login experience. I am happy with the ShopEase App and would recommend it.,4,ShopEase App,2025-10-01,Website,CUST00186
+"Average experience. Some parts are good, but login bug needs improvement.",4,LearnMate App,2025-12-29,Website,CUST00187
+Best best best product buy now discount offer,1,LearnMate App,2026-03-20,Website,CUST00188
+Frustrated with LearnMate App. login bug is a recurring problem.,2,LearnMate App,2026-02-17,App Store,CUST00189
+"Product is fine for casual use, although login bug appears sometimes.",4,LearnMate App,2026-02-19,Google Play,CUST00190
+Excellent reports. I am happy with the ShopEase App and would recommend it.,4,ShopEase App,2026-03-15,Google Play,CUST00191
+Very satisfied with FinTrack App. The login experience is reliable and consistent.,4,FinTrack App,2026-04-06,Website,CUST00192
+"Average experience. Some parts are good, but app crash needs improvement.",4,ShopEase App,2025-12-13,App Store,CUST00193
+Very satisfied with FinTrack App. The reports is reliable and consistent.,5,FinTrack App,2026-04-05,App Store,CUST00194
+Very satisfied with LearnMate App. The notifications is reliable and consistent.,5,LearnMate App,2026-03-09,Google Play,CUST00195
+Not worth the price because of slow performance. I may return it.,2,LearnMate App,2025-12-08,Google Play,CUST00196
+It works as expected. I have mixed feelings about the login experience.,4,ShopEase App,2025-10-24,App Store,CUST00197
+It works as expected. I have mixed feelings about the checkout flow.,4,ShopEase App,2025-11-30,Website,CUST00198
+The LearnMate App is okay overall. user interface is decent but not exceptional.,3,LearnMate App,2026-02-09,Google Play,CUST00199
+"Product is fine for casual use, although app crash appears sometimes.",3,FinTrack App,2025-12-20,App Store,CUST00200
+Bad experience with FinTrack App. Facing app crash and support did not help.,2,FinTrack App,2026-03-14,App Store,CUST00201
+The ShopEase App feels premium and the checkout flow is better than expected.,5,ShopEase App,2025-11-14,App Store,CUST00202
+Bad experience with LearnMate App. Facing slow performance and support did not help.,1,LearnMate App,2025-12-19,Google Play,CUST00203
+Loved the user interface. Delivery was quick and setup was simple.,5,ShopEase App,2026-01-21,App Store,CUST00204
+Frustrated with LearnMate App. login bug is a recurring problem.,1,LearnMate App,2025-10-21,App Store,CUST00205
+Very satisfied with LearnMate App. The reports is reliable and consistent.,5,LearnMate App,2025-09-24,Website,CUST00206
+Worst purchase recently. login bug keeps happening again and again.,1,FinTrack App,2026-03-09,Google Play,CUST00207
+The ShopEase App is okay overall. login experience is decent but not exceptional.,3,ShopEase App,2026-03-30,Website,CUST00208
+Very satisfied with LearnMate App. The notifications is reliable and consistent.,5,LearnMate App,2025-11-05,App Store,CUST00209
+Excellent checkout flow. I am happy with the ShopEase App and would recommend it.,4,ShopEase App,2025-10-23,App Store,CUST00210
+It works as expected. I have mixed feelings about the user interface.,4,LearnMate App,2025-11-06,Google Play,CUST00211
+Very satisfied with ShopEase App. The reports is reliable and consistent.,5,ShopEase App,2025-11-16,Website,CUST00212
+Excellent user interface. I am happy with the ShopEase App and would recommend it.,5,ShopEase App,2025-10-18,Google Play,CUST00213
+Very satisfied with FinTrack App. The checkout flow is reliable and consistent.,5,FinTrack App,2026-01-02,Google Play,CUST00214
+Very satisfied with LearnMate App. The checkout flow is reliable and consistent.,4,LearnMate App,2025-12-03,App Store,CUST00215
+Not worth the price because of refund delay. I may return it.,2,FinTrack App,2025-10-08,Google Play,CUST00216
+"Product is fine for casual use, although login bug appears sometimes.",3,FinTrack App,2026-02-26,Website,CUST00217
+The FinTrack App has slow performance. Very disappointed after using it for a week.,2,FinTrack App,2025-11-20,Website,CUST00218
+Excellent notifications. I am happy with the LearnMate App and would recommend it.,5,LearnMate App,2026-01-17,App Store,CUST00219
+Frustrated with ShopEase App. bad customer support is a recurring problem.,2,ShopEase App,2025-11-26,Google Play,CUST00220
+It works as expected. I have mixed feelings about the user interface.,3,FinTrack App,2026-04-12,App Store,CUST00221
+The LearnMate App feels premium and the login experience is better than expected.,5,LearnMate App,2026-01-11,Website,CUST00222
+The LearnMate App feels premium and the reports is better than expected.,5,LearnMate App,2026-01-16,Google Play,CUST00223
+The LearnMate App has bad customer support. Very disappointed after using it for a week.,2,LearnMate App,2026-02-07,App Store,CUST00224
+It works as expected. I have mixed feelings about the login experience.,3,FinTrack App,2025-10-14,App Store,CUST00225
+Frustrated with LearnMate App. bad customer support is a recurring problem.,1,LearnMate App,2025-12-02,Google Play,CUST00226
+The FinTrack App is okay overall. user interface is decent but not exceptional.,3,FinTrack App,2026-01-19,App Store,CUST00227
+The FinTrack App feels premium and the reports is better than expected.,4,FinTrack App,2026-04-10,Website,CUST00228
+"Average experience. Some parts are good, but login bug needs improvement.",3,ShopEase App,2026-02-19,App Store,CUST00229
+Not worth the price because of login bug. I may return it.,2,LearnMate App,2026-04-06,Website,CUST00230
+"Product is fine for casual use, although app crash appears sometimes.",4,LearnMate App,2025-09-17,Website,CUST00231
+Frustrated with FinTrack App. app crash is a recurring problem.,1,FinTrack App,2026-02-02,App Store,CUST00232
+Loved the login experience. Delivery was quick and setup was simple.,5,ShopEase App,2025-11-14,Google Play,CUST00233
+The LearnMate App feels premium and the notifications is better than expected.,4,LearnMate App,2025-12-21,App Store,CUST00234
+Not worth the price because of slow performance. I may return it.,2,ShopEase App,2025-12-22,Website,CUST00235
+The FinTrack App feels premium and the notifications is better than expected.,4,FinTrack App,2025-09-17,Google Play,CUST00236
+Loved the checkout flow. Delivery was quick and setup was simple.,5,LearnMate App,2025-10-06,Google Play,CUST00237
+Very satisfied with LearnMate App. The user interface is reliable and consistent.,5,LearnMate App,2025-10-31,Website,CUST00238
+Very satisfied with ShopEase App. The checkout flow is reliable and consistent.,4,ShopEase App,2025-11-01,Google Play,CUST00239
+Worst purchase recently. refund delay keeps happening again and again.,2,ShopEase App,2025-12-29,App Store,CUST00240
+Loved the login experience. Delivery was quick and setup was simple.,5,FinTrack App,2026-03-14,App Store,CUST00241
+"Product is fine for casual use, although slow performance appears sometimes.",3,LearnMate App,2026-03-21,Website,CUST00242
+Excellent login experience. I am happy with the LearnMate App and would recommend it.,5,LearnMate App,2025-10-07,Website,CUST00243
+Very satisfied with LearnMate App. The user interface is reliable and consistent.,5,LearnMate App,2026-02-18,App Store,CUST00244
+"Product is fine for casual use, although bad customer support appears sometimes.",3,FinTrack App,2026-01-13,Website,CUST00245
+It works as expected. I have mixed feelings about the notifications.,4,ShopEase App,2025-09-24,Google Play,CUST00246
+Very satisfied with LearnMate App. The user interface is reliable and consistent.,4,LearnMate App,2026-02-23,Google Play,CUST00247
+Very satisfied with FinTrack App. The notifications is reliable and consistent.,4,FinTrack App,2025-11-27,Google Play,CUST00248
+Excellent notifications. I am happy with the FinTrack App and would recommend it.,5,FinTrack App,2026-02-19,Google Play,CUST00249
+Not worth the price because of refund delay. I may return it.,2,LearnMate App,2026-02-13,Google Play,CUST00250
+Excellent reports. I am happy with the ShopEase App and would recommend it.,5,ShopEase App,2025-11-14,Website,CUST00251
+Loved the login experience. Delivery was quick and setup was simple.,5,ShopEase App,2026-04-13,Website,CUST00252
+Great value for money. reports works smoothly after daily use.,5,ShopEase App,2026-02-25,Website,CUST00253
+Great value for money. notifications works smoothly after daily use.,5,FinTrack App,2025-10-27,Google Play,CUST00254
+It works as expected. I have mixed feelings about the user interface.,3,ShopEase App,2026-03-08,App Store,CUST00255
+Not worth the price because of bad customer support. I may return it.,2,FinTrack App,2025-11-27,Google Play,CUST00256
+Great value for money. notifications works smoothly after daily use.,5,LearnMate App,2025-09-25,Website,CUST00257
+Great value for money. user interface works smoothly after daily use.,4,ShopEase App,2025-11-23,App Store,CUST00258
+"Average experience. Some parts are good, but bad customer support needs improvement.",3,LearnMate App,2026-03-31,App Store,CUST00259
+Excellent notifications. I am happy with the LearnMate App and would recommend it.,4,LearnMate App,2026-02-02,App Store,CUST00260
+"Average experience. Some parts are good, but app crash needs improvement.",3,FinTrack App,2025-10-11,Website,CUST00261
+Excellent notifications. I am happy with the LearnMate App and would recommend it.,4,LearnMate App,2025-09-23,Google Play,CUST00262
+The LearnMate App is okay overall. reports is decent but not exceptional.,3,LearnMate App,2025-10-16,Website,CUST00263
+The LearnMate App has bad customer support. Very disappointed after using it for a week.,2,LearnMate App,2026-03-29,Website,CUST00264
+"Product is fine for casual use, although login bug appears sometimes.",3,FinTrack App,2026-01-12,App Store,CUST00265
+Bad experience with ShopEase App. Facing login bug and support did not help.,2,ShopEase App,2025-10-26,App Store,CUST00266
+The ShopEase App has login bug. Very disappointed after using it for a week.,2,ShopEase App,2025-11-20,Google Play,CUST00267
+Loved the login experience. Delivery was quick and setup was simple.,5,ShopEase App,2026-02-18,Google Play,CUST00268
+"Product is fine for casual use, although refund delay appears sometimes.",3,FinTrack App,2025-11-09,App Store,CUST00269
+Great value for money. notifications works smoothly after daily use.,5,LearnMate App,2025-10-03,Google Play,CUST00270
+"Product is fine for casual use, although bad customer support appears sometimes.",3,ShopEase App,2026-03-01,Google Play,CUST00271
+Loved the reports. Delivery was quick and setup was simple.,5,ShopEase App,2026-02-09,App Store,CUST00272
+Frustrated with ShopEase App. bad customer support is a recurring problem.,1,ShopEase App,2026-04-02,Website,CUST00273
+Frustrated with FinTrack App. bad customer support is a recurring problem.,1,FinTrack App,2026-04-12,Website,CUST00274
+Excellent notifications. I am happy with the LearnMate App and would recommend it.,5,LearnMate App,2025-12-01,Website,CUST00275
+The ShopEase App has login bug. Very disappointed after using it for a week.,2,ShopEase App,2026-01-10,Google Play,CUST00276
+Loved the user interface. Delivery was quick and setup was simple.,5,FinTrack App,2026-03-03,App Store,CUST00277
+The FinTrack App feels premium and the notifications is better than expected.,4,FinTrack App,2026-02-23,Google Play,CUST00278
+Excellent reports. I am happy with the FinTrack App and would recommend it.,5,FinTrack App,2026-02-13,Website,CUST00279
+Excellent notifications. I am happy with the LearnMate App and would recommend it.,4,LearnMate App,2026-04-10,Website,CUST00280
+Very satisfied with ShopEase App. The login experience is reliable and consistent.,4,ShopEase App,2025-09-25,Website,CUST00281
+Excellent user interface. I am happy with the ShopEase App and would recommend it.,4,ShopEase App,2026-02-10,Website,CUST00282
+Excellent reports. I am happy with the LearnMate App and would recommend it.,5,LearnMate App,2025-09-19,Website,CUST00283
+Excellent reports. I am happy with the FinTrack App and would recommend it.,5,FinTrack App,2026-02-23,Google Play,CUST00284
+Bad experience with ShopEase App. Facing slow performance and support did not help.,1,ShopEase App,2025-10-01,Website,CUST00285
+Worst purchase recently. refund delay keeps happening again and again.,2,ShopEase App,2025-10-01,Google Play,CUST00286
+It works as expected. I have mixed feelings about the checkout flow.,3,LearnMate App,2026-03-09,Google Play,CUST00287
+The FinTrack App feels premium and the login experience is better than expected.,5,FinTrack App,2025-12-09,Google Play,CUST00288
+Excellent reports. I am happy with the ShopEase App and would recommend it.,5,ShopEase App,2025-10-27,Website,CUST00289
+Excellent login experience. I am happy with the FinTrack App and would recommend it.,5,FinTrack App,2026-04-02,App Store,CUST00290
+"Product is fine for casual use, although slow performance appears sometimes.",3,FinTrack App,2026-03-14,Google Play,CUST00291
+"Product is fine for casual use, although slow performance appears sometimes.",4,LearnMate App,2025-10-21,Google Play,CUST00292
+Loved the reports. Delivery was quick and setup was simple.,4,ShopEase App,2026-03-11,Website,CUST00293
+The LearnMate App feels premium and the login experience is better than expected.,4,LearnMate App,2025-12-31,App Store,CUST00294
+Frustrated with FinTrack App. app crash is a recurring problem.,2,FinTrack App,2025-12-16,Website,CUST00295
+Loved the checkout flow. Delivery was quick and setup was simple.,4,FinTrack App,2025-09-28,App Store,CUST00296
+Great value for money. reports works smoothly after daily use.,5,ShopEase App,2025-09-26,Website,CUST00297
+Bad experience with FinTrack App. Facing login bug and support did not help.,2,FinTrack App,2026-02-19,App Store,CUST00298
+Frustrated with FinTrack App. refund delay is a recurring problem.,2,FinTrack App,2025-10-25,Google Play,CUST00299
+"Product is fine for casual use, although slow performance appears sometimes.",3,FinTrack App,2026-01-06,Website,CUST00300
+Loved the notifications. Delivery was quick and setup was simple.,4,FinTrack App,2025-12-07,Google Play,CUST00301
+"Product is fine for casual use, although slow performance appears sometimes.",3,FinTrack App,2026-01-13,Google Play,CUST00302
+Loved the reports. Delivery was quick and setup was simple.,4,FinTrack App,2025-10-30,App Store,CUST00303
+Very satisfied with LearnMate App. The reports is reliable and consistent.,4,LearnMate App,2025-11-05,App Store,CUST00304
+Great value for money. notifications works smoothly after daily use.,4,FinTrack App,2026-01-12,Google Play,CUST00305
+The FinTrack App has refund delay. Very disappointed after using it for a week.,2,FinTrack App,2026-04-05,Google Play,CUST00306
+The LearnMate App has slow performance. Very disappointed after using it for a week.,2,LearnMate App,2025-12-29,Google Play,CUST00307
+The LearnMate App has bad customer support. Very disappointed after using it for a week.,2,LearnMate App,2025-09-18,App Store,CUST00308
+The FinTrack App has bad customer support. Very disappointed after using it for a week.,2,FinTrack App,2025-11-10,Website,CUST00309
+Best best best product buy now discount offer,1,LearnMate App,2025-09-25,Google Play,CUST00310
+The LearnMate App feels premium and the checkout flow is better than expected.,5,LearnMate App,2026-04-13,Website,CUST00311
+The FinTrack App feels premium and the user interface is better than expected.,4,FinTrack App,2026-03-21,Website,CUST00312
+Great value for money. notifications works smoothly after daily use.,5,ShopEase App,2025-10-08,Website,CUST00313
+Loved the checkout flow. Delivery was quick and setup was simple.,5,FinTrack App,2026-02-11,Website,CUST00314
+Excellent checkout flow. I am happy with the FinTrack App and would recommend it.,5,FinTrack App,2026-02-22,App Store,CUST00315
+"Product is fine for casual use, although bad customer support appears sometimes.",3,LearnMate App,2025-12-09,Website,CUST00316
+Excellent user interface. I am happy with the ShopEase App and would recommend it.,5,ShopEase App,2026-04-06,Website,CUST00317
+Excellent notifications. I am happy with the LearnMate App and would recommend it.,4,LearnMate App,2026-03-06,Website,CUST00318
+Very satisfied with ShopEase App. The notifications is reliable and consistent.,4,ShopEase App,2025-09-25,Website,CUST00319
+The LearnMate App feels premium and the login experience is better than expected.,5,LearnMate App,2026-04-01,Website,CUST00320
+"Average experience. Some parts are good, but bad customer support needs improvement.",4,LearnMate App,2026-03-26,Website,CUST00321
+Great value for money. reports works smoothly after daily use.,5,LearnMate App,2025-11-22,App Store,CUST00322
+Excellent login experience. I am happy with the FinTrack App and would recommend it.,5,FinTrack App,2026-01-08,App Store,CUST00323
+The ShopEase App is okay overall. user interface is decent but not exceptional.,4,ShopEase App,2026-01-08,App Store,CUST00324
+Bad experience with FinTrack App. Facing app crash and support did not help.,2,FinTrack App,2025-12-24,Google Play,CUST00325
+The FinTrack App feels premium and the reports is better than expected.,4,FinTrack App,2026-03-12,Google Play,CUST00326
+"Product is fine for casual use, although login bug appears sometimes.",3,LearnMate App,2026-03-08,App Store,CUST00327
+Excellent checkout flow. I am happy with the ShopEase App and would recommend it.,4,ShopEase App,2026-02-27,Website,CUST00328
+Great value for money. reports works smoothly after daily use.,5,FinTrack App,2025-12-09,Website,CUST00329
+The ShopEase App feels premium and the user interface is better than expected.,5,ShopEase App,2026-01-06,Website,CUST00330
+Excellent reports. I am happy with the ShopEase App and would recommend it.,5,ShopEase App,2026-01-16,Google Play,CUST00331
+It works as expected. I have mixed feelings about the notifications.,3,FinTrack App,2025-10-27,App Store,CUST00332
+Very satisfied with FinTrack App. The reports is reliable and consistent.,5,FinTrack App,2025-11-14,Google Play,CUST00333
+Excellent checkout flow. I am happy with the FinTrack App and would recommend it.,5,FinTrack App,2025-11-01,App Store,CUST00334
+Very satisfied with LearnMate App. The notifications is reliable and consistent.,4,LearnMate App,2025-12-19,Google Play,CUST00335
+Worst purchase recently. app crash keeps happening again and again.,2,ShopEase App,2026-01-20,App Store,CUST00336
+"Product is fine for casual use, although refund delay appears sometimes.",3,FinTrack App,2025-12-08,Website,CUST00337
+Worst purchase recently. slow performance keeps happening again and again.,2,ShopEase App,2026-03-20,Website,CUST00338
+It works as expected. I have mixed feelings about the login experience.,3,LearnMate App,2025-10-20,Google Play,CUST00339
+Excellent checkout flow. I am happy with the FinTrack App and would recommend it.,5,FinTrack App,2026-01-07,Google Play,CUST00340
+The LearnMate App has refund delay. Very disappointed after using it for a week.,2,LearnMate App,2025-11-10,Website,CUST00341
+"Product is fine for casual use, although refund delay appears sometimes.",3,FinTrack App,2026-03-07,App Store,CUST00342
+Great value for money. checkout flow works smoothly after daily use.,4,FinTrack App,2026-02-16,Website,CUST00343
+Great value for money. reports works smoothly after daily use.,5,ShopEase App,2025-12-22,App Store,CUST00344
+Loved the notifications. Delivery was quick and setup was simple.,5,ShopEase App,2025-10-07,Website,CUST00345
+The ShopEase App has slow performance. Very disappointed after using it for a week.,2,ShopEase App,2026-01-01,Website,CUST00346
+Great value for money. user interface works smoothly after daily use.,5,LearnMate App,2025-11-07,Google Play,CUST00347
+Loved the user interface. Delivery was quick and setup was simple.,5,FinTrack App,2025-09-16,Google Play,CUST00348
+The FinTrack App has bad customer support. Very disappointed after using it for a week.,1,FinTrack App,2026-02-07,Website,CUST00349
+Very satisfied with FinTrack App. The checkout flow is reliable and consistent.,5,FinTrack App,2026-01-18,Website,CUST00350
+The ShopEase App feels premium and the checkout flow is better than expected.,4,ShopEase App,2026-01-11,Website,CUST00351
+"Product is fine for casual use, although bad customer support appears sometimes.",3,ShopEase App,2026-03-01,Google Play,CUST00352
+Bad experience with FinTrack App. Facing slow performance and support did not help.,2,FinTrack App,2025-10-15,Google Play,CUST00353
+Loved the notifications. Delivery was quick and setup was simple.,5,LearnMate App,2026-02-06,App Store,CUST00354
+"Average experience. Some parts are good, but login bug needs improvement.",3,LearnMate App,2026-03-21,Website,CUST00355
+Worst purchase recently. slow performance keeps happening again and again.,1,LearnMate App,2026-01-11,App Store,CUST00356
+The FinTrack App is okay overall. login experience is decent but not exceptional.,3,FinTrack App,2025-12-31,App Store,CUST00357
+The ShopEase App feels premium and the notifications is better than expected.,5,ShopEase App,2025-10-04,Website,CUST00358
+Worst purchase recently. slow performance keeps happening again and again.,2,FinTrack App,2025-12-06,Website,CUST00359
+Excellent notifications. I am happy with the ShopEase App and would recommend it.,4,ShopEase App,2026-02-10,Website,CUST00360
+The FinTrack App feels premium and the user interface is better than expected.,5,FinTrack App,2026-04-02,App Store,CUST00361
+Frustrated with FinTrack App. slow performance is a recurring problem.,2,FinTrack App,2025-11-10,Website,CUST00362
+"Product is fine for casual use, although refund delay appears sometimes.",3,LearnMate App,2026-02-03,Website,CUST00363
+Great value for money. login experience works smoothly after daily use.,5,ShopEase App,2025-09-19,Google Play,CUST00364
+Promo code available whatsapp for free reward,1,FinTrack App,2026-03-29,Website,CUST00365
+The ShopEase App has app crash. Very disappointed after using it for a week.,1,ShopEase App,2025-10-17,Google Play,CUST00366
+Excellent reports. I am happy with the ShopEase App and would recommend it.,4,ShopEase App,2025-10-05,Google Play,CUST00367
+Very satisfied with FinTrack App. The checkout flow is reliable and consistent.,5,FinTrack App,2025-11-04,Google Play,CUST00368
+Excellent login experience. I am happy with the LearnMate App and would recommend it.,5,LearnMate App,2025-11-18,Google Play,CUST00369
+Worst purchase recently. refund delay keeps happening again and again.,1,FinTrack App,2026-02-12,Google Play,CUST00370
+Worst purchase recently. slow performance keeps happening again and again.,2,FinTrack App,2025-11-25,Website,CUST00371
+The FinTrack App is okay overall. user interface is decent but not exceptional.,3,FinTrack App,2026-01-22,Google Play,CUST00372
+Bad experience with LearnMate App. Facing slow performance and support did not help.,2,LearnMate App,2025-10-28,App Store,CUST00373
+Very satisfied with LearnMate App. The login experience is reliable and consistent.,5,LearnMate App,2026-03-15,Website,CUST00374
+FREE FREE FREE discount code visit http://example.com,5,FinTrack App,2025-12-14,Google Play,CUST00375
+Best best best product buy now discount offer,1,LearnMate App,2026-03-28,Google Play,CUST00376
+Very satisfied with FinTrack App. The user interface is reliable and consistent.,5,FinTrack App,2026-03-29,App Store,CUST00377
+Loved the login experience. Delivery was quick and setup was simple.,5,LearnMate App,2026-01-19,App Store,CUST00378
+The LearnMate App feels premium and the notifications is better than expected.,5,LearnMate App,2026-02-03,Google Play,CUST00379
+Promo code available whatsapp for free reward,5,FinTrack App,2025-09-18,Google Play,CUST00380
+"Average experience. Some parts are good, but bad customer support needs improvement.",3,FinTrack App,2026-03-02,Website,CUST00381
+Bad experience with ShopEase App. Facing refund delay and support did not help.,1,ShopEase App,2026-03-23,Google Play,CUST00382
+Bad experience with ShopEase App. Facing login bug and support did not help.,2,ShopEase App,2026-02-14,Google Play,CUST00383
+It works as expected. I have mixed feelings about the checkout flow.,4,FinTrack App,2026-03-29,App Store,CUST00384
+"Product is fine for casual use, although login bug appears sometimes.",3,LearnMate App,2026-03-04,App Store,CUST00385
+Loved the notifications. Delivery was quick and setup was simple.,5,LearnMate App,2025-10-12,App Store,CUST00386
+Loved the reports. Delivery was quick and setup was simple.,4,FinTrack App,2026-03-22,Google Play,CUST00387
+It works as expected. I have mixed feelings about the login experience.,3,LearnMate App,2026-02-16,App Store,CUST00388
+Not worth the price because of app crash. I may return it.,2,LearnMate App,2026-03-03,Google Play,CUST00389
+Very satisfied with FinTrack App. The notifications is reliable and consistent.,5,FinTrack App,2026-01-22,App Store,CUST00390
+Loved the login experience. Delivery was quick and setup was simple.,5,LearnMate App,2025-10-15,App Store,CUST00391
+"Average experience. Some parts are good, but app crash needs improvement.",3,ShopEase App,2025-10-30,Google Play,CUST00392
+Very satisfied with ShopEase App. The checkout flow is reliable and consistent.,4,ShopEase App,2026-03-17,App Store,CUST00393
+"Average experience. Some parts are good, but refund delay needs improvement.",3,LearnMate App,2026-01-31,Website,CUST00394
+It works as expected. I have mixed feelings about the login experience.,3,LearnMate App,2026-01-19,App Store,CUST00395
+Great value for money. notifications works smoothly after daily use.,5,ShopEase App,2026-02-13,Google Play,CUST00396
+Great value for money. user interface works smoothly after daily use.,5,LearnMate App,2025-12-11,Website,CUST00397
+Great value for money. checkout flow works smoothly after daily use.,4,ShopEase App,2026-03-03,Google Play,CUST00398
+Very satisfied with LearnMate App. The login experience is reliable and consistent.,4,LearnMate App,2025-10-14,App Store,CUST00399
+It works as expected. I have mixed feelings about the login experience.,3,ShopEase App,2026-01-01,Website,CUST00400
+Great value for money. checkout flow works smoothly after daily use.,5,FinTrack App,2025-12-05,Google Play,CUST00401
+"Product is fine for casual use, although bad customer support appears sometimes.",3,LearnMate App,2026-03-10,Google Play,CUST00402
+The LearnMate App feels premium and the notifications is better than expected.,5,LearnMate App,2025-11-30,Website,CUST00403
+Very satisfied with ShopEase App. The login experience is reliable and consistent.,5,ShopEase App,2025-11-27,Google Play,CUST00404
+The ShopEase App is okay overall. reports is decent but not exceptional.,4,ShopEase App,2025-10-08,Website,CUST00405
+Not worth the price because of login bug. I may return it.,2,LearnMate App,2026-02-07,Google Play,CUST00406
+Loved the notifications. Delivery was quick and setup was simple.,5,FinTrack App,2026-04-13,Website,CUST00407
+Very satisfied with LearnMate App. The user interface is reliable and consistent.,5,LearnMate App,2025-12-30,Google Play,CUST00408
+"Product is fine for casual use, although slow performance appears sometimes.",3,ShopEase App,2026-02-22,Google Play,CUST00409
+Frustrated with FinTrack App. login bug is a recurring problem.,2,FinTrack App,2026-01-29,Website,CUST00410
+The LearnMate App feels premium and the login experience is better than expected.,4,LearnMate App,2025-12-17,Google Play,CUST00411
+The LearnMate App has bad customer support. Very disappointed after using it for a week.,1,LearnMate App,2025-12-05,App Store,CUST00412
+The ShopEase App feels premium and the notifications is better than expected.,5,ShopEase App,2025-10-26,Website,CUST00413
+Loved the reports. Delivery was quick and setup was simple.,5,ShopEase App,2025-11-03,Google Play,CUST00414
+The ShopEase App has bad customer support. Very disappointed after using it for a week.,1,ShopEase App,2026-02-27,App Store,CUST00415
+Frustrated with ShopEase App. app crash is a recurring problem.,2,ShopEase App,2026-04-05,App Store,CUST00416
+Worst purchase recently. bad customer support keeps happening again and again.,1,FinTrack App,2025-09-29,Google Play,CUST00417
+"Product is fine for casual use, although app crash appears sometimes.",3,LearnMate App,2025-12-17,App Store,CUST00418
+Frustrated with LearnMate App. slow performance is a recurring problem.,1,LearnMate App,2026-02-08,Google Play,CUST00419
+Frustrated with LearnMate App. refund delay is a recurring problem.,1,LearnMate App,2026-01-20,App Store,CUST00420
+The FinTrack App feels premium and the notifications is better than expected.,5,FinTrack App,2026-03-22,Website,CUST00421
+Loved the reports. Delivery was quick and setup was simple.,5,ShopEase App,2025-10-29,Google Play,CUST00422
+The ShopEase App is okay overall. notifications is decent but not exceptional.,4,ShopEase App,2026-01-18,Google Play,CUST00423
+The ShopEase App feels premium and the user interface is better than expected.,5,ShopEase App,2026-03-08,App Store,CUST00424
+The ShopEase App is okay overall. checkout flow is decent but not exceptional.,4,ShopEase App,2025-09-20,App Store,CUST00425
+Great value for money. login experience works smoothly after daily use.,5,LearnMate App,2026-02-03,App Store,CUST00426
+Great value for money. login experience works smoothly after daily use.,5,LearnMate App,2026-01-06,Google Play,CUST00427
+Not worth the price because of slow performance. I may return it.,1,ShopEase App,2025-11-07,App Store,CUST00428
+Not worth the price because of bad customer support. I may return it.,2,LearnMate App,2025-11-24,Google Play,CUST00429
+The LearnMate App has login bug. Very disappointed after using it for a week.,1,LearnMate App,2026-01-01,Website,CUST00430
+Very satisfied with LearnMate App. The notifications is reliable and consistent.,5,LearnMate App,2025-12-14,Google Play,CUST00431
+The LearnMate App has bad customer support. Very disappointed after using it for a week.,2,LearnMate App,2025-09-22,Website,CUST00432
+Great value for money. checkout flow works smoothly after daily use.,5,LearnMate App,2025-12-26,Google Play,CUST00433
+The LearnMate App feels premium and the login experience is better than expected.,5,LearnMate App,2025-11-17,Google Play,CUST00434
+Worst purchase recently. login bug keeps happening again and again.,1,LearnMate App,2026-01-15,App Store,CUST00435
+The FinTrack App feels premium and the user interface is better than expected.,5,FinTrack App,2025-11-04,App Store,CUST00436
+Frustrated with ShopEase App. refund delay is a recurring problem.,2,ShopEase App,2025-09-20,Google Play,CUST00437
+Excellent reports. I am happy with the LearnMate App and would recommend it.,4,LearnMate App,2025-11-04,App Store,CUST00438
+The ShopEase App feels premium and the user interface is better than expected.,5,ShopEase App,2025-11-20,Website,CUST00439
+Loved the login experience. Delivery was quick and setup was simple.,5,LearnMate App,2026-01-27,Website,CUST00440
+Not worth the price because of slow performance. I may return it.,2,FinTrack App,2026-04-11,Google Play,CUST00441
+The ShopEase App feels premium and the reports is better than expected.,5,ShopEase App,2026-02-15,Google Play,CUST00442
+The ShopEase App feels premium and the reports is better than expected.,5,ShopEase App,2025-09-22,Google Play,CUST00443
+The LearnMate App is okay overall. checkout flow is decent but not exceptional.,3,LearnMate App,2026-02-11,App Store,CUST00444
+Loved the checkout flow. Delivery was quick and setup was simple.,4,FinTrack App,2026-03-11,App Store,CUST00445
+Excellent checkout flow. I am happy with the LearnMate App and would recommend it.,4,LearnMate App,2025-10-03,App Store,CUST00446
+Bad experience with ShopEase App. Facing bad customer support and support did not help.,2,ShopEase App,2026-02-17,App Store,CUST00447
+Great value for money. notifications works smoothly after daily use.,5,FinTrack App,2025-12-21,Website,CUST00448
+Loved the user interface. Delivery was quick and setup was simple.,5,FinTrack App,2025-10-30,Website,CUST00449
+"Average experience. Some parts are good, but slow performance needs improvement.",3,ShopEase App,2025-12-05,Google Play,CUST00450
+Great value for money. login experience works smoothly after daily use.,5,ShopEase App,2025-10-17,Google Play,CUST00451
+Worst purchase recently. login bug keeps happening again and again.,2,ShopEase App,2026-03-28,Website,CUST00452
+Frustrated with ShopEase App. login bug is a recurring problem.,1,ShopEase App,2026-01-18,Website,CUST00453
+Excellent checkout flow. I am happy with the LearnMate App and would recommend it.,4,LearnMate App,2025-10-23,Google Play,CUST00454
+Excellent notifications. I am happy with the ShopEase App and would recommend it.,5,ShopEase App,2026-01-12,Website,CUST00455
+The ShopEase App feels premium and the notifications is better than expected.,5,ShopEase App,2026-01-10,App Store,CUST00456
+Very satisfied with FinTrack App. The notifications is reliable and consistent.,4,FinTrack App,2025-11-26,Google Play,CUST00457
+Promo code available whatsapp for free reward,1,ShopEase App,2026-02-11,Google Play,CUST00458
+Bad experience with LearnMate App. Facing bad customer support and support did not help.,2,LearnMate App,2025-11-17,Google Play,CUST00459
+Very satisfied with ShopEase App. The login experience is reliable and consistent.,5,ShopEase App,2026-03-08,Website,CUST00460
+Loved the notifications. Delivery was quick and setup was simple.,5,FinTrack App,2025-10-05,Google Play,CUST00461
+Very satisfied with ShopEase App. The notifications is reliable and consistent.,4,ShopEase App,2025-09-16,Website,CUST00462
+Worst purchase recently. refund delay keeps happening again and again.,2,ShopEase App,2025-11-08,Google Play,CUST00463
+Great value for money. login experience works smoothly after daily use.,5,ShopEase App,2026-02-16,Website,CUST00464
+Not worth the price because of bad customer support. I may return it.,1,FinTrack App,2025-09-20,Google Play,CUST00465
+Great value for money. notifications works smoothly after daily use.,5,ShopEase App,2025-11-30,Google Play,CUST00466
+Very satisfied with LearnMate App. The user interface is reliable and consistent.,5,LearnMate App,2026-03-04,App Store,CUST00467
+Loved the checkout flow. Delivery was quick and setup was simple.,5,FinTrack App,2026-01-14,App Store,CUST00468
+Excellent checkout flow. I am happy with the FinTrack App and would recommend it.,5,FinTrack App,2025-11-01,Website,CUST00469
+The FinTrack App feels premium and the user interface is better than expected.,5,FinTrack App,2026-03-07,App Store,CUST00470
+Loved the user interface. Delivery was quick and setup was simple.,4,ShopEase App,2025-11-28,Google Play,CUST00471
+Not worth the price because of slow performance. I may return it.,2,ShopEase App,2025-11-30,Website,CUST00472
+Bad experience with ShopEase App. Facing app crash and support did not help.,2,ShopEase App,2025-10-04,Website,CUST00473
+It works as expected. I have mixed feelings about the checkout flow.,4,LearnMate App,2026-01-11,Google Play,CUST00474
+Loved the notifications. Delivery was quick and setup was simple.,4,ShopEase App,2026-03-30,Google Play,CUST00475
+Great value for money. reports works smoothly after daily use.,5,FinTrack App,2025-10-06,Google Play,CUST00476
+It works as expected. I have mixed feelings about the user interface.,3,ShopEase App,2026-01-08,Website,CUST00477
+Promo code available whatsapp for free reward,5,FinTrack App,2026-03-25,Google Play,CUST00478
+The FinTrack App feels premium and the checkout flow is better than expected.,4,FinTrack App,2025-09-16,Google Play,CUST00479
+Frustrated with LearnMate App. bad customer support is a recurring problem.,2,LearnMate App,2025-12-27,Website,CUST00480
+Promo code available whatsapp for free reward,5,LearnMate App,2026-04-11,Website,CUST00481
+Excellent checkout flow. I am happy with the LearnMate App and would recommend it.,4,LearnMate App,2025-10-17,Google Play,CUST00482
+"Average experience. Some parts are good, but app crash needs improvement.",4,FinTrack App,2026-01-16,Google Play,CUST00483
+Not worth the price because of slow performance. I may return it.,1,ShopEase App,2025-12-01,Google Play,CUST00484
+Not worth the price because of app crash. I may return it.,2,ShopEase App,2025-10-24,Google Play,CUST00485
+Loved the login experience. Delivery was quick and setup was simple.,5,ShopEase App,2025-11-16,Website,CUST00486
+Not worth the price because of app crash. I may return it.,2,FinTrack App,2026-02-23,Google Play,CUST00487
+Best best best product buy now discount offer,1,ShopEase App,2026-02-03,Website,CUST00488
+"Product is fine for casual use, although refund delay appears sometimes.",4,ShopEase App,2026-03-19,Website,CUST00489
+The FinTrack App is okay overall. login experience is decent but not exceptional.,4,FinTrack App,2026-01-01,Google Play,CUST00490
+It works as expected. I have mixed feelings about the checkout flow.,4,ShopEase App,2026-01-19,Google Play,CUST00491
+Worst purchase recently. app crash keeps happening again and again.,2,ShopEase App,2025-11-27,Google Play,CUST00492
+Frustrated with ShopEase App. refund delay is a recurring problem.,2,ShopEase App,2026-02-12,Google Play,CUST00493
+It works as expected. I have mixed feelings about the checkout flow.,3,LearnMate App,2026-03-19,App Store,CUST00494
+"Product is fine for casual use, although refund delay appears sometimes.",3,ShopEase App,2025-11-26,Google Play,CUST00495
+Loved the reports. Delivery was quick and setup was simple.,5,FinTrack App,2026-02-17,Google Play,CUST00496
+Best best best product buy now discount offer,5,ShopEase App,2025-09-27,Website,CUST00497
+Not worth the price because of slow performance. I may return it.,2,ShopEase App,2025-09-23,Website,CUST00498
+Great value for money. user interface works smoothly after daily use.,5,FinTrack App,2026-02-05,Google Play,CUST00499
+Frustrated with ShopEase App. refund delay is a recurring problem.,2,ShopEase App,2025-10-23,App Store,CUST00500
+Excellent login experience. I am happy with the LearnMate App and would recommend it.,4,LearnMate App,2026-04-07,App Store,CUST00501
+Excellent user interface. I am happy with the LearnMate App and would recommend it.,4,LearnMate App,2025-09-25,Website,CUST00502
+"Product is fine for casual use, although slow performance appears sometimes.",4,FinTrack App,2025-11-28,Website,CUST00503
+Excellent login experience. I am happy with the LearnMate App and would recommend it.,4,LearnMate App,2025-12-17,Website,CUST00504
+Worst purchase recently. bad customer support keeps happening again and again.,2,FinTrack App,2025-11-16,Google Play,CUST00505
+Great value for money. user interface works smoothly after daily use.,5,ShopEase App,2025-11-22,Google Play,CUST00506
+Not worth the price because of slow performance. I may return it.,1,LearnMate App,2025-12-31,Website,CUST00507
+"Product is fine for casual use, although bad customer support appears sometimes.",3,ShopEase App,2026-04-06,Website,CUST00508
+The FinTrack App feels premium and the login experience is better than expected.,5,FinTrack App,2025-10-06,Google Play,CUST00509
+Frustrated with ShopEase App. bad customer support is a recurring problem.,1,ShopEase App,2026-03-03,Google Play,CUST00510
+Frustrated with FinTrack App. login bug is a recurring problem.,2,FinTrack App,2025-12-26,App Store,CUST00511
+The ShopEase App has login bug. Very disappointed after using it for a week.,2,ShopEase App,2025-11-25,Google Play,CUST00512
+Frustrated with LearnMate App. bad customer support is a recurring problem.,2,LearnMate App,2025-11-06,Website,CUST00513
+Bad experience with LearnMate App. Facing login bug and support did not help.,2,LearnMate App,2025-12-27,Website,CUST00514
+It works as expected. I have mixed feelings about the user interface.,3,FinTrack App,2026-03-19,App Store,CUST00515
+"Average experience. Some parts are good, but refund delay needs improvement.",4,FinTrack App,2025-12-03,Website,CUST00516
+Loved the login experience. Delivery was quick and setup was simple.,5,FinTrack App,2025-11-20,Website,CUST00517
+The LearnMate App is okay overall. login experience is decent but not exceptional.,3,LearnMate App,2025-11-20,App Store,CUST00518
+Worst purchase recently. bad customer support keeps happening again and again.,2,FinTrack App,2026-02-08,App Store,CUST00519
+"Average experience. Some parts are good, but refund delay needs improvement.",4,FinTrack App,2026-02-22,Website,CUST00520
+The ShopEase App has login bug. Very disappointed after using it for a week.,2,ShopEase App,2026-04-03,Website,CUST00521
+Very satisfied with LearnMate App. The checkout flow is reliable and consistent.,5,LearnMate App,2025-11-17,Website,CUST00522
+The FinTrack App is okay overall. notifications is decent but not exceptional.,3,FinTrack App,2025-10-22,Google Play,CUST00523
+Great value for money. login experience works smoothly after daily use.,4,FinTrack App,2026-01-14,Google Play,CUST00524
+Great value for money. user interface works smoothly after daily use.,5,LearnMate App,2026-02-05,Website,CUST00525
+Not worth the price because of bad customer support. I may return it.,2,LearnMate App,2026-03-10,App Store,CUST00526
+The FinTrack App is okay overall. reports is decent but not exceptional.,3,FinTrack App,2026-01-17,Google Play,CUST00527
+Worst purchase recently. bad customer support keeps happening again and again.,2,LearnMate App,2025-09-23,App Store,CUST00528
+Excellent user interface. I am happy with the FinTrack App and would recommend it.,5,FinTrack App,2025-10-15,Google Play,CUST00529
+Best best best product buy now discount offer,5,LearnMate App,2025-12-02,App Store,CUST00530
+It works as expected. I have mixed feelings about the login experience.,3,ShopEase App,2026-04-03,Google Play,CUST00531
+Great value for money. reports works smoothly after daily use.,5,ShopEase App,2026-01-18,Website,CUST00532
+Great value for money. login experience works smoothly after daily use.,5,FinTrack App,2026-02-08,App Store,CUST00533
+Loved the checkout flow. Delivery was quick and setup was simple.,5,ShopEase App,2026-03-29,Google Play,CUST00534
+Very satisfied with ShopEase App. The checkout flow is reliable and consistent.,5,ShopEase App,2025-12-07,Website,CUST00535
+"Product is fine for casual use, although slow performance appears sometimes.",4,ShopEase App,2025-12-10,App Store,CUST00536
+Great value for money. notifications works smoothly after daily use.,5,LearnMate App,2026-03-15,Google Play,CUST00537
+Frustrated with LearnMate App. refund delay is a recurring problem.,2,LearnMate App,2025-11-03,Google Play,CUST00538
+Excellent user interface. I am happy with the FinTrack App and would recommend it.,4,FinTrack App,2026-03-26,Google Play,CUST00539
+Frustrated with LearnMate App. slow performance is a recurring problem.,1,LearnMate App,2025-11-24,Google Play,CUST00540
+Loved the login experience. Delivery was quick and setup was simple.,4,ShopEase App,2025-12-06,Website,CUST00541
+Great value for money. notifications works smoothly after daily use.,5,FinTrack App,2025-12-30,Google Play,CUST00542
+"Average experience. Some parts are good, but app crash needs improvement.",3,ShopEase App,2025-10-10,Google Play,CUST00543
+The FinTrack App has app crash. Very disappointed after using it for a week.,2,FinTrack App,2025-12-02,Google Play,CUST00544
+"Product is fine for casual use, although login bug appears sometimes.",3,FinTrack App,2025-09-21,Google Play,CUST00545
+Excellent notifications. I am happy with the FinTrack App and would recommend it.,4,FinTrack App,2025-12-06,App Store,CUST00546
+Loved the reports. Delivery was quick and setup was simple.,5,FinTrack App,2025-11-14,Website,CUST00547
+"Product is fine for casual use, although app crash appears sometimes.",3,FinTrack App,2026-01-11,App Store,CUST00548
+The FinTrack App is okay overall. checkout flow is decent but not exceptional.,4,FinTrack App,2025-11-22,Google Play,CUST00549
+Very satisfied with FinTrack App. The user interface is reliable and consistent.,4,FinTrack App,2026-02-07,App Store,CUST00550
+Not worth the price because of login bug. I may return it.,2,FinTrack App,2025-10-28,Website,CUST00551
+Great value for money. checkout flow works smoothly after daily use.,5,LearnMate App,2026-04-11,Google Play,CUST00552
+Loved the reports. Delivery was quick and setup was simple.,5,LearnMate App,2026-01-16,Google Play,CUST00553
+Very satisfied with ShopEase App. The reports is reliable and consistent.,5,ShopEase App,2025-11-26,Website,CUST00554
+It works as expected. I have mixed feelings about the login experience.,3,LearnMate App,2025-12-25,Google Play,CUST00555
+Great value for money. reports works smoothly after daily use.,5,ShopEase App,2026-04-08,Website,CUST00556
+It works as expected. I have mixed feelings about the notifications.,3,LearnMate App,2025-11-16,App Store,CUST00557
+Bad experience with FinTrack App. Facing refund delay and support did not help.,1,FinTrack App,2025-09-19,App Store,CUST00558
+Loved the checkout flow. Delivery was quick and setup was simple.,5,LearnMate App,2026-03-06,Google Play,CUST00559
+Loved the user interface. Delivery was quick and setup was simple.,4,ShopEase App,2026-02-28,Website,CUST00560
+Excellent login experience. I am happy with the LearnMate App and would recommend it.,4,LearnMate App,2026-02-15,App Store,CUST00561
+Excellent checkout flow. I am happy with the FinTrack App and would recommend it.,5,FinTrack App,2026-01-06,Google Play,CUST00562
+"Average experience. Some parts are good, but slow performance needs improvement.",3,ShopEase App,2026-04-11,Google Play,CUST00563
+Very satisfied with FinTrack App. The checkout flow is reliable and consistent.,5,FinTrack App,2025-11-25,Google Play,CUST00564
+Very satisfied with FinTrack App. The login experience is reliable and consistent.,5,FinTrack App,2025-12-25,Website,CUST00565
+"Average experience. Some parts are good, but slow performance needs improvement.",4,LearnMate App,2025-11-03,Website,CUST00566
+The FinTrack App feels premium and the user interface is better than expected.,5,FinTrack App,2025-10-01,Website,CUST00567
+Promo code available whatsapp for free reward,5,LearnMate App,2025-09-20,Website,CUST00568
+The LearnMate App is okay overall. checkout flow is decent but not exceptional.,4,LearnMate App,2026-02-26,App Store,CUST00569
+"Product is fine for casual use, although bad customer support appears sometimes.",3,ShopEase App,2025-10-16,App Store,CUST00570
+Very satisfied with ShopEase App. The user interface is reliable and consistent.,5,ShopEase App,2025-11-11,Website,CUST00571
+Excellent notifications. I am happy with the ShopEase App and would recommend it.,5,ShopEase App,2025-11-03,App Store,CUST00572
+Great value for money. reports works smoothly after daily use.,5,LearnMate App,2025-11-17,Google Play,CUST00573
+Worst purchase recently. app crash keeps happening again and again.,2,FinTrack App,2026-01-03,App Store,CUST00574
+Worst purchase recently. app crash keeps happening again and again.,1,ShopEase App,2025-11-15,App Store,CUST00575
+Loved the reports. Delivery was quick and setup was simple.,4,LearnMate App,2026-02-20,Website,CUST00576
+Excellent login experience. I am happy with the LearnMate App and would recommend it.,5,LearnMate App,2025-09-23,Google Play,CUST00577
+The FinTrack App is okay overall. login experience is decent but not exceptional.,3,FinTrack App,2025-12-01,Google Play,CUST00578
+Bad experience with FinTrack App. Facing refund delay and support did not help.,2,FinTrack App,2025-11-29,Google Play,CUST00579
+"Product is fine for casual use, although slow performance appears sometimes.",3,LearnMate App,2026-04-04,Website,CUST00580
+Excellent checkout flow. I am happy with the ShopEase App and would recommend it.,5,ShopEase App,2026-02-20,Website,CUST00581
+Very satisfied with ShopEase App. The user interface is reliable and consistent.,4,ShopEase App,2025-11-03,Website,CUST00582
+Great value for money. login experience works smoothly after daily use.,5,LearnMate App,2026-02-08,Google Play,CUST00583
+The ShopEase App feels premium and the checkout flow is better than expected.,4,ShopEase App,2026-02-20,Website,CUST00584
+Great value for money. login experience works smoothly after daily use.,5,FinTrack App,2026-02-11,App Store,CUST00585
+Great value for money. user interface works smoothly after daily use.,5,ShopEase App,2025-10-22,Google Play,CUST00586
+The ShopEase App is okay overall. notifications is decent but not exceptional.,3,ShopEase App,2026-02-12,Website,CUST00587
+The FinTrack App feels premium and the user interface is better than expected.,4,FinTrack App,2026-01-01,Google Play,CUST00588
+It works as expected. I have mixed feelings about the notifications.,3,FinTrack App,2026-01-14,Website,CUST00589
+Excellent user interface. I am happy with the LearnMate App and would recommend it.,4,LearnMate App,2025-11-30,Website,CUST00590
+"Average experience. Some parts are good, but bad customer support needs improvement.",4,ShopEase App,2025-09-15,Google Play,CUST00591
+Not worth the price because of slow performance. I may return it.,2,ShopEase App,2026-01-16,Google Play,CUST00592
+Excellent checkout flow. I am happy with the FinTrack App and would recommend it.,5,FinTrack App,2025-12-16,Google Play,CUST00593
+Great value for money. login experience works smoothly after daily use.,5,LearnMate App,2026-01-05,App Store,CUST00594
+The FinTrack App feels premium and the login experience is better than expected.,5,FinTrack App,2025-11-26,Google Play,CUST00595
+Excellent user interface. I am happy with the ShopEase App and would recommend it.,5,ShopEase App,2025-11-04,Google Play,CUST00596
+The FinTrack App has bad customer support. Very disappointed after using it for a week.,2,FinTrack App,2026-04-04,Website,CUST00597
+Very satisfied with ShopEase App. The checkout flow is reliable and consistent.,4,ShopEase App,2026-04-10,App Store,CUST00598
+The LearnMate App has app crash. Very disappointed after using it for a week.,1,LearnMate App,2025-10-21,Google Play,CUST00599
+The FinTrack App feels premium and the user interface is better than expected.,5,FinTrack App,2025-12-19,Website,CUST00600
+Great value for money. user interface works smoothly after daily use.,4,FinTrack App,2026-01-30,Google Play,CUST00601
+The FinTrack App has login bug. Very disappointed after using it for a week.,2,FinTrack App,2026-01-23,Google Play,CUST00602
+Loved the login experience. Delivery was quick and setup was simple.,5,LearnMate App,2026-02-19,Website,CUST00603
+Great value for money. user interface works smoothly after daily use.,5,LearnMate App,2026-01-25,App Store,CUST00604
+The LearnMate App is okay overall. checkout flow is decent but not exceptional.,4,LearnMate App,2025-11-22,App Store,CUST00605
+Loved the reports. Delivery was quick and setup was simple.,5,FinTrack App,2025-11-14,App Store,CUST00606
+The ShopEase App is okay overall. user interface is decent but not exceptional.,3,ShopEase App,2025-11-19,App Store,CUST00607
+It works as expected. I have mixed feelings about the checkout flow.,3,ShopEase App,2025-11-12,App Store,CUST00608
+Great value for money. checkout flow works smoothly after daily use.,5,ShopEase App,2025-12-28,App Store,CUST00609
+Excellent checkout flow. I am happy with the ShopEase App and would recommend it.,5,ShopEase App,2026-01-06,Google Play,CUST00610
+It works as expected. I have mixed feelings about the login experience.,3,ShopEase App,2026-01-24,Website,CUST00611
+Great value for money. login experience works smoothly after daily use.,4,FinTrack App,2025-12-16,Google Play,CUST00612
+Worst purchase recently. login bug keeps happening again and again.,2,FinTrack App,2026-03-24,App Store,CUST00613
+The FinTrack App is okay overall. user interface is decent but not exceptional.,3,FinTrack App,2026-03-23,Website,CUST00614
+Bad experience with ShopEase App. Facing login bug and support did not help.,2,ShopEase App,2025-12-27,App Store,CUST00615
+The ShopEase App feels premium and the user interface is better than expected.,5,ShopEase App,2025-11-12,App Store,CUST00616
+"Product is fine for casual use, although refund delay appears sometimes.",3,ShopEase App,2026-04-04,Website,CUST00617
+Not worth the price because of login bug. I may return it.,2,ShopEase App,2026-01-02,Google Play,CUST00618
+The FinTrack App feels premium and the checkout flow is better than expected.,5,FinTrack App,2025-09-22,Website,CUST00619
+Loved the login experience. Delivery was quick and setup was simple.,5,ShopEase App,2025-12-14,Website,CUST00620
+The LearnMate App is okay overall. checkout flow is decent but not exceptional.,4,LearnMate App,2025-12-07,App Store,CUST00621
+Frustrated with FinTrack App. login bug is a recurring problem.,2,FinTrack App,2026-02-23,Website,CUST00622
+"Product is fine for casual use, although slow performance appears sometimes.",3,ShopEase App,2025-10-01,App Store,CUST00623
+The FinTrack App has refund delay. Very disappointed after using it for a week.,1,FinTrack App,2026-02-25,App Store,CUST00624
+"Average experience. Some parts are good, but slow performance needs improvement.",3,FinTrack App,2026-03-10,Google Play,CUST00625
+Very satisfied with FinTrack App. The login experience is reliable and consistent.,5,FinTrack App,2025-11-06,App Store,CUST00626
+Loved the checkout flow. Delivery was quick and setup was simple.,5,FinTrack App,2026-01-25,App Store,CUST00627
+Excellent reports. I am happy with the ShopEase App and would recommend it.,5,ShopEase App,2026-01-30,Google Play,CUST00628
+Loved the reports. Delivery was quick and setup was simple.,5,ShopEase App,2025-12-03,Google Play,CUST00629
+Loved the user interface. Delivery was quick and setup was simple.,5,FinTrack App,2026-02-12,App Store,CUST00630
+Very satisfied with ShopEase App. The reports is reliable and consistent.,5,ShopEase App,2026-01-07,Google Play,CUST00631
+Excellent user interface. I am happy with the FinTrack App and would recommend it.,5,FinTrack App,2026-01-18,Website,CUST00632
+Great value for money. login experience works smoothly after daily use.,5,LearnMate App,2026-01-09,Website,CUST00633
+Loved the user interface. Delivery was quick and setup was simple.,5,ShopEase App,2025-11-17,App Store,CUST00634
+Excellent checkout flow. I am happy with the ShopEase App and would recommend it.,5,ShopEase App,2026-02-07,Website,CUST00635
+The FinTrack App feels premium and the reports is better than expected.,4,FinTrack App,2026-01-30,Website,CUST00636
+Very satisfied with ShopEase App. The checkout flow is reliable and consistent.,4,ShopEase App,2025-12-18,Google Play,CUST00637
+Loved the checkout flow. Delivery was quick and setup was simple.,4,ShopEase App,2025-11-18,Google Play,CUST00638
+Not worth the price because of bad customer support. I may return it.,1,FinTrack App,2025-12-11,App Store,CUST00639
+Not worth the price because of login bug. I may return it.,2,FinTrack App,2026-03-15,Google Play,CUST00640
+"Product is fine for casual use, although app crash appears sometimes.",4,ShopEase App,2026-02-02,Google Play,CUST00641
+Bad experience with FinTrack App. Facing login bug and support did not help.,2,FinTrack App,2025-10-28,Google Play,CUST00642
+Excellent notifications. I am happy with the FinTrack App and would recommend it.,4,FinTrack App,2026-03-23,Website,CUST00643
+Excellent notifications. I am happy with the LearnMate App and would recommend it.,5,LearnMate App,2025-12-15,App Store,CUST00644
+Very satisfied with LearnMate App. The user interface is reliable and consistent.,5,LearnMate App,2026-03-12,App Store,CUST00645
+Excellent login experience. I am happy with the LearnMate App and would recommend it.,5,LearnMate App,2025-12-02,Website,CUST00646
+Bad experience with FinTrack App. Facing slow performance and support did not help.,1,FinTrack App,2025-12-19,Google Play,CUST00647
+Bad experience with FinTrack App. Facing app crash and support did not help.,2,FinTrack App,2025-12-10,Google Play,CUST00648
+Excellent login experience. I am happy with the FinTrack App and would recommend it.,5,FinTrack App,2025-10-27,Website,CUST00649
+"Product is fine for casual use, although refund delay appears sometimes.",4,ShopEase App,2025-11-02,Website,CUST00650
+Excellent login experience. I am happy with the ShopEase App and would recommend it.,4,ShopEase App,2025-10-12,Google Play,CUST00651
+Great value for money. notifications works smoothly after daily use.,4,ShopEase App,2025-11-08,App Store,CUST00652
+Worst purchase recently. login bug keeps happening again and again.,2,LearnMate App,2025-10-02,Google Play,CUST00653
+The LearnMate App has app crash. Very disappointed after using it for a week.,2,LearnMate App,2026-01-30,Website,CUST00654
+"Average experience. Some parts are good, but refund delay needs improvement.",4,ShopEase App,2026-02-23,App Store,CUST00655
+Very satisfied with ShopEase App. The reports is reliable and consistent.,4,ShopEase App,2026-01-16,Website,CUST00656
+Frustrated with LearnMate App. bad customer support is a recurring problem.,2,LearnMate App,2026-02-25,Website,CUST00657
+Worst purchase recently. slow performance keeps happening again and again.,1,LearnMate App,2026-02-19,Google Play,CUST00658
+Loved the checkout flow. Delivery was quick and setup was simple.,5,FinTrack App,2025-10-05,Website,CUST00659
+"Product is fine for casual use, although slow performance appears sometimes.",3,ShopEase App,2025-11-06,App Store,CUST00660
+"Product is fine for casual use, although slow performance appears sometimes.",3,LearnMate App,2025-12-05,App Store,CUST00661
+The LearnMate App feels premium and the notifications is better than expected.,4,LearnMate App,2026-03-21,Google Play,CUST00662
+"Product is fine for casual use, although slow performance appears sometimes.",4,LearnMate App,2026-03-12,Website,CUST00663
+Excellent notifications. I am happy with the LearnMate App and would recommend it.,5,LearnMate App,2026-02-23,App Store,CUST00664
+Very satisfied with FinTrack App. The login experience is reliable and consistent.,5,FinTrack App,2025-10-17,Google Play,CUST00665
+The FinTrack App has refund delay. Very disappointed after using it for a week.,2,FinTrack App,2026-01-02,Google Play,CUST00666
+It works as expected. I have mixed feelings about the reports.,3,LearnMate App,2025-10-30,App Store,CUST00667
+Loved the checkout flow. Delivery was quick and setup was simple.,5,LearnMate App,2026-04-03,App Store,CUST00668
+Loved the reports. Delivery was quick and setup was simple.,5,ShopEase App,2026-01-01,App Store,CUST00669
+Frustrated with FinTrack App. app crash is a recurring problem.,2,FinTrack App,2026-01-02,App Store,CUST00670
+Great value for money. reports works smoothly after daily use.,5,LearnMate App,2025-10-29,Website,CUST00671
+The ShopEase App feels premium and the notifications is better than expected.,5,ShopEase App,2026-02-17,Website,CUST00672
+Great value for money. checkout flow works smoothly after daily use.,5,LearnMate App,2025-11-02,Google Play,CUST00673
+Great value for money. checkout flow works smoothly after daily use.,5,ShopEase App,2026-03-24,App Store,CUST00674
+Best best best product buy now discount offer,1,LearnMate App,2025-09-24,App Store,CUST00675
+Worst purchase recently. slow performance keeps happening again and again.,2,LearnMate App,2025-11-19,App Store,CUST00676
+"Average experience. Some parts are good, but login bug needs improvement.",3,LearnMate App,2025-09-29,Website,CUST00677
+"Average experience. Some parts are good, but app crash needs improvement.",3,FinTrack App,2026-02-23,App Store,CUST00678
+Very satisfied with ShopEase App. The user interface is reliable and consistent.,5,ShopEase App,2025-10-22,Website,CUST00679
+Loved the reports. Delivery was quick and setup was simple.,5,LearnMate App,2026-03-31,Google Play,CUST00680
+Not worth the price because of app crash. I may return it.,1,ShopEase App,2025-11-02,Website,CUST00681
+Worst purchase recently. refund delay keeps happening again and again.,2,ShopEase App,2026-03-02,Website,CUST00682
+"Average experience. Some parts are good, but app crash needs improvement.",3,LearnMate App,2026-02-24,Google Play,CUST00683
+Loved the reports. Delivery was quick and setup was simple.,4,ShopEase App,2025-12-02,Website,CUST00684
+It works as expected. I have mixed feelings about the login experience.,4,FinTrack App,2025-12-30,Website,CUST00685
+The LearnMate App feels premium and the checkout flow is better than expected.,4,LearnMate App,2025-12-19,Google Play,CUST00686
+"Average experience. Some parts are good, but refund delay needs improvement.",3,ShopEase App,2026-01-08,Google Play,CUST00687
+Best best best product buy now discount offer,5,FinTrack App,2025-11-20,Google Play,CUST00688
+Loved the user interface. Delivery was quick and setup was simple.,4,LearnMate App,2025-10-27,Website,CUST00689
+"Product is fine for casual use, although app crash appears sometimes.",3,FinTrack App,2025-09-22,App Store,CUST00690
+Frustrated with LearnMate App. app crash is a recurring problem.,1,LearnMate App,2025-11-22,Google Play,CUST00691
+Very satisfied with FinTrack App. The login experience is reliable and consistent.,5,FinTrack App,2026-04-05,Website,CUST00692
+Great value for money. checkout flow works smoothly after daily use.,5,ShopEase App,2026-02-16,App Store,CUST00693
+Great value for money. reports works smoothly after daily use.,4,ShopEase App,2025-12-26,Website,CUST00694
+Excellent login experience. I am happy with the ShopEase App and would recommend it.,4,ShopEase App,2026-03-12,App Store,CUST00695
+Worst purchase recently. refund delay keeps happening again and again.,1,LearnMate App,2026-03-13,App Store,CUST00696
+It works as expected. I have mixed feelings about the user interface.,3,ShopEase App,2025-12-29,Website,CUST00697
+"Product is fine for casual use, although app crash appears sometimes.",3,FinTrack App,2025-12-07,Website,CUST00698
+Bad experience with ShopEase App. Facing app crash and support did not help.,2,ShopEase App,2026-01-02,App Store,CUST00699
+The LearnMate App is okay overall. checkout flow is decent but not exceptional.,4,LearnMate App,2025-11-03,Website,CUST00700
+FREE FREE FREE discount code visit http://example.com,5,FinTrack App,2026-03-06,App Store,CUST00701
+The ShopEase App feels premium and the login experience is better than expected.,4,ShopEase App,2026-01-31,Website,CUST00702
+Loved the login experience. Delivery was quick and setup was simple.,5,LearnMate App,2026-03-17,App Store,CUST00703
+Bad experience with ShopEase App. Facing login bug and support did not help.,2,ShopEase App,2026-01-14,Website,CUST00704
+Great value for money. reports works smoothly after daily use.,5,LearnMate App,2026-03-19,Website,CUST00705
+Loved the user interface. Delivery was quick and setup was simple.,5,FinTrack App,2026-02-26,Google Play,CUST00706
+Excellent user interface. I am happy with the LearnMate App and would recommend it.,5,LearnMate App,2025-11-11,Google Play,CUST00707
+Bad experience with FinTrack App. Facing login bug and support did not help.,2,FinTrack App,2026-02-13,Website,CUST00708
+It works as expected. I have mixed feelings about the notifications.,3,LearnMate App,2025-12-21,App Store,CUST00709
+Best best best product buy now discount offer,5,FinTrack App,2025-12-23,Google Play,CUST00710
+"Product is fine for casual use, although refund delay appears sometimes.",3,LearnMate App,2026-02-16,Website,CUST00711
+The FinTrack App has bad customer support. Very disappointed after using it for a week.,2,FinTrack App,2025-10-22,App Store,CUST00712
+Excellent checkout flow. I am happy with the ShopEase App and would recommend it.,5,ShopEase App,2025-11-26,Website,CUST00713
+Very satisfied with LearnMate App. The notifications is reliable and consistent.,5,LearnMate App,2026-03-10,Website,CUST00714
+Worst purchase recently. bad customer support keeps happening again and again.,1,ShopEase App,2026-03-14,App Store,CUST00715
+Loved the reports. Delivery was quick and setup was simple.,4,FinTrack App,2026-03-22,Website,CUST00716
+Best best best product buy now discount offer,5,LearnMate App,2025-10-25,Website,CUST00717
+Great value for money. checkout flow works smoothly after daily use.,5,ShopEase App,2025-12-24,App Store,CUST00718
+Excellent reports. I am happy with the ShopEase App and would recommend it.,5,ShopEase App,2025-10-09,App Store,CUST00719
+"Product is fine for casual use, although bad customer support appears sometimes.",3,LearnMate App,2025-10-26,Website,CUST00720
+Bad experience with ShopEase App. Facing slow performance and support did not help.,2,ShopEase App,2026-04-08,Google Play,CUST00721
+Best best best product buy now discount offer,1,ShopEase App,2026-04-04,Website,CUST00722
+FREE FREE FREE discount code visit http://example.com,1,ShopEase App,2025-12-15,Google Play,CUST00723
+Not worth the price because of login bug. I may return it.,2,FinTrack App,2026-01-04,Website,CUST00724
+Very satisfied with FinTrack App. The login experience is reliable and consistent.,5,FinTrack App,2025-12-25,Google Play,CUST00725
+"Product is fine for casual use, although app crash appears sometimes.",3,FinTrack App,2026-04-12,App Store,CUST00726
+Very satisfied with ShopEase App. The login experience is reliable and consistent.,5,ShopEase App,2025-10-06,Google Play,CUST00727
+Excellent login experience. I am happy with the FinTrack App and would recommend it.,5,FinTrack App,2026-02-08,Website,CUST00728
+"Average experience. Some parts are good, but bad customer support needs improvement.",3,LearnMate App,2026-02-27,App Store,CUST00729
+The FinTrack App is okay overall. notifications is decent but not exceptional.,3,FinTrack App,2026-04-06,Website,CUST00730
+Very satisfied with ShopEase App. The user interface is reliable and consistent.,5,ShopEase App,2026-01-18,Website,CUST00731
+The LearnMate App feels premium and the login experience is better than expected.,5,LearnMate App,2025-10-15,Website,CUST00732
+The FinTrack App feels premium and the user interface is better than expected.,5,FinTrack App,2025-10-16,App Store,CUST00733
+Bad experience with LearnMate App. Facing app crash and support did not help.,1,LearnMate App,2025-11-19,Website,CUST00734
+Excellent user interface. I am happy with the FinTrack App and would recommend it.,5,FinTrack App,2026-02-01,App Store,CUST00735
+Loved the notifications. Delivery was quick and setup was simple.,5,FinTrack App,2026-04-03,Website,CUST00736
+"Average experience. Some parts are good, but bad customer support needs improvement.",3,FinTrack App,2025-12-04,Website,CUST00737
+The LearnMate App feels premium and the login experience is better than expected.,5,LearnMate App,2025-09-24,Google Play,CUST00738
+Very satisfied with FinTrack App. The user interface is reliable and consistent.,4,FinTrack App,2026-02-13,Google Play,CUST00739
+Loved the login experience. Delivery was quick and setup was simple.,4,ShopEase App,2025-11-20,App Store,CUST00740
+Frustrated with ShopEase App. login bug is a recurring problem.,1,ShopEase App,2026-01-01,Website,CUST00741
+It works as expected. I have mixed feelings about the login experience.,4,FinTrack App,2026-03-12,Website,CUST00742
+Not worth the price because of refund delay. I may return it.,2,LearnMate App,2025-12-31,Google Play,CUST00743
+Excellent login experience. I am happy with the ShopEase App and would recommend it.,5,ShopEase App,2025-10-04,Google Play,CUST00744
+It works as expected. I have mixed feelings about the user interface.,3,LearnMate App,2025-12-08,Google Play,CUST00745
+Loved the reports. Delivery was quick and setup was simple.,4,ShopEase App,2025-09-17,App Store,CUST00746
+Not worth the price because of slow performance. I may return it.,2,FinTrack App,2026-03-20,Website,CUST00747
+Worst purchase recently. login bug keeps happening again and again.,2,FinTrack App,2026-02-08,Website,CUST00748
+The LearnMate App has app crash. Very disappointed after using it for a week.,2,LearnMate App,2025-12-05,Google Play,CUST00749
+Great value for money. user interface works smoothly after daily use.,4,ShopEase App,2025-12-27,Website,CUST00750
+Great value for money. user interface works smoothly after daily use.,5,FinTrack App,2025-10-17,Website,CUST00751
+The FinTrack App feels premium and the notifications is better than expected.,5,FinTrack App,2026-02-17,Website,CUST00752
+Very satisfied with ShopEase App. The notifications is reliable and consistent.,5,ShopEase App,2025-11-27,Website,CUST00753
+Worst purchase recently. login bug keeps happening again and again.,2,LearnMate App,2025-10-07,Website,CUST00754
+Frustrated with FinTrack App. app crash is a recurring problem.,1,FinTrack App,2025-11-15,Website,CUST00755
+Not worth the price because of login bug. I may return it.,1,FinTrack App,2026-01-19,Website,CUST00756
+Very satisfied with LearnMate App. The user interface is reliable and consistent.,5,LearnMate App,2026-01-20,App Store,CUST00757
+Excellent login experience. I am happy with the LearnMate App and would recommend it.,5,LearnMate App,2026-02-19,Google Play,CUST00758
+Very satisfied with LearnMate App. The checkout flow is reliable and consistent.,5,LearnMate App,2025-12-12,Website,CUST00759
+Frustrated with LearnMate App. app crash is a recurring problem.,2,LearnMate App,2026-01-07,Website,CUST00760
+Loved the reports. Delivery was quick and setup was simple.,4,FinTrack App,2025-10-19,App Store,CUST00761
+The ShopEase App feels premium and the checkout flow is better than expected.,5,ShopEase App,2025-10-13,App Store,CUST00762
+Excellent login experience. I am happy with the LearnMate App and would recommend it.,4,LearnMate App,2026-01-16,App Store,CUST00763
+Frustrated with LearnMate App. bad customer support is a recurring problem.,2,LearnMate App,2025-12-02,Google Play,CUST00764
+Loved the checkout flow. Delivery was quick and setup was simple.,5,FinTrack App,2025-09-29,App Store,CUST00765
+The ShopEase App feels premium and the notifications is better than expected.,5,ShopEase App,2025-09-16,Google Play,CUST00766
+Very satisfied with ShopEase App. The notifications is reliable and consistent.,4,ShopEase App,2026-01-03,Google Play,CUST00767
+Great value for money. reports works smoothly after daily use.,5,LearnMate App,2026-01-17,Google Play,CUST00768
+Very satisfied with FinTrack App. The checkout flow is reliable and consistent.,4,FinTrack App,2025-11-30,App Store,CUST00769
+Loved the login experience. Delivery was quick and setup was simple.,5,ShopEase App,2026-01-05,Website,CUST00770
+Loved the notifications. Delivery was quick and setup was simple.,4,FinTrack App,2025-11-02,Google Play,CUST00771
+Great value for money. notifications works smoothly after daily use.,5,ShopEase App,2026-03-04,Google Play,CUST00772
+The FinTrack App has bad customer support. Very disappointed after using it for a week.,2,FinTrack App,2026-01-19,Website,CUST00773
+The ShopEase App has refund delay. Very disappointed after using it for a week.,2,ShopEase App,2026-03-23,Website,CUST00774
+The FinTrack App feels premium and the login experience is better than expected.,4,FinTrack App,2025-10-24,Google Play,CUST00775
+Great value for money. notifications works smoothly after daily use.,5,FinTrack App,2026-03-22,Website,CUST00776
+"Average experience. Some parts are good, but app crash needs improvement.",4,ShopEase App,2025-11-17,App Store,CUST00777
+The FinTrack App feels premium and the notifications is better than expected.,5,FinTrack App,2026-03-13,App Store,CUST00778
+The ShopEase App feels premium and the login experience is better than expected.,5,ShopEase App,2025-10-31,Website,CUST00779
+The FinTrack App feels premium and the login experience is better than expected.,4,FinTrack App,2025-09-24,App Store,CUST00780
+Not worth the price because of refund delay. I may return it.,2,ShopEase App,2025-10-08,Google Play,CUST00781
+Very satisfied with LearnMate App. The notifications is reliable and consistent.,4,LearnMate App,2025-12-10,Google Play,CUST00782
+Loved the login experience. Delivery was quick and setup was simple.,5,ShopEase App,2025-11-22,Google Play,CUST00783
+Great value for money. notifications works smoothly after daily use.,5,FinTrack App,2025-09-25,Google Play,CUST00784
+Great value for money. notifications works smoothly after daily use.,4,FinTrack App,2026-02-17,App Store,CUST00785
+Very satisfied with ShopEase App. The notifications is reliable and consistent.,4,ShopEase App,2025-10-13,App Store,CUST00786
+Very satisfied with FinTrack App. The notifications is reliable and consistent.,5,FinTrack App,2026-04-10,Website,CUST00787
+Excellent notifications. I am happy with the LearnMate App and would recommend it.,5,LearnMate App,2025-11-24,Website,CUST00788
+"Average experience. Some parts are good, but refund delay needs improvement.",4,FinTrack App,2025-09-25,Google Play,CUST00789
+"Product is fine for casual use, although app crash appears sometimes.",3,FinTrack App,2026-02-01,Google Play,CUST00790
+Great value for money. user interface works smoothly after daily use.,5,FinTrack App,2025-10-17,Google Play,CUST00791
+The LearnMate App is okay overall. notifications is decent but not exceptional.,3,LearnMate App,2026-02-23,App Store,CUST00792
+Great value for money. checkout flow works smoothly after daily use.,5,ShopEase App,2026-04-05,Website,CUST00793
+The LearnMate App feels premium and the reports is better than expected.,5,LearnMate App,2026-02-06,Google Play,CUST00794
+The LearnMate App has bad customer support. Very disappointed after using it for a week.,1,LearnMate App,2026-01-29,Website,CUST00795
+Great value for money. user interface works smoothly after daily use.,5,ShopEase App,2026-04-02,Website,CUST00796
+Excellent reports. I am happy with the FinTrack App and would recommend it.,5,FinTrack App,2026-02-08,Google Play,CUST00797
+"Average experience. Some parts are good, but refund delay needs improvement.",3,LearnMate App,2026-03-18,Website,CUST00798
+The ShopEase App feels premium and the notifications is better than expected.,5,ShopEase App,2025-10-28,Google Play,CUST00799
+The ShopEase App feels premium and the login experience is better than expected.,4,ShopEase App,2025-10-19,App Store,CUST00800

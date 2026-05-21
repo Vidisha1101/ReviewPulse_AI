@@ -1,0 +1,21 @@
+review_text,rating,product,date,platform,customer_id
+"Camera quality is excellent and portraits look natural, but the battery drain is noticeable after the last update.",4,PixelMax Pro,2026-01-04,Amazon,C001
+"Worst phone I used. Heating issue starts within ten minutes and customer support did not help.",1,PixelMax Pro,2026-01-12,Flipkart,C002
+"Delivery was late and the box was damaged, but the product works fine.",3,SoundBeat X2,2026-01-20,Amazon,C003
+"Amazing sound quality for the price. Battery backup is also solid.",5,SoundBeat X2,2026-02-02,Website,C004
+"The app crashes every time I open reports. Slow performance after login.",2,FinTrack App,2026-02-10,Google Play,C005
+"Good display and smooth performance. No complaints so far.",5,PixelMax Pro,2026-02-15,Amazon,C006
+"Bad customer support. Refund request has been pending for two weeks.",1,HomeClean 360,2026-02-22,Website,C007
+"Overheating during charging and battery backup is poor.",2,PixelMax Pro,2026-03-01,Flipkart,C008
+"The product feels premium and setup was simple.",5,HomeClean 360,2026-03-05,Amazon,C009
+"Slow performance, lag, and freeze issues after the new update.",2,FinTrack App,2026-03-15,Google Play,C010
+"Excellent delivery experience and packaging was secure.",5,SoundBeat X2,2026-03-18,Amazon,C011
+"Screen brightness is low outdoors and touch response is inconsistent.",2,PixelMax Pro,2026-04-02,Flipkart,C012
+"Not worth the price. Cheap plastic and poor quality finish.",2,HomeClean 360,2026-04-09,Website,C013
+"Love the camera and display, but heating issue appears while gaming.",4,PixelMax Pro,2026-04-18,Amazon,C014
+"FREE FREE FREE discount code visit http://example.com",5,SoundBeat X2,2026-04-21,Website,C015
+"Battery drain battery drain battery drain!!! I am frustrated.",1,PixelMax Pro,2026-05-01,Flipkart,C016
+"Support team replaced the defective unit quickly. Happy with service now.",4,HomeClean 360,2026-05-02,Website,C017
+"The latest build fixed crashes, but reports still load slowly.",3,FinTrack App,2026-05-04,Google Play,C018
+"Packaging was poor and delivery was delayed again.",2,SoundBeat X2,2026-05-05,Amazon,C019
+"Great value. Sound is clear, bass is balanced, and battery lasts all day.",5,SoundBeat X2,2026-05-06,Flipkart,C020
